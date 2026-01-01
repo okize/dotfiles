@@ -29,6 +29,7 @@ alias wtc='wt switch --create -x claude'
 ## Misc programs ##
 alias macdown="open -a 'MacDown 3000' "
 alias mou="macdown" # muscle memory
+alias md="macdown"
 
 # Alias youtube-dl to yt-dlp
 alias youtube-dl="yt-dlp"
