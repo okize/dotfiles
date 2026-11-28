@@ -39,6 +39,8 @@ os_marketing_name () {
     ["13"]="Ventura"
     ["14"]="Sonoma"
     ["15"]="Sequoia"
+    ["26"]="Tahoe"
+    ["27"]="Golden Gate"
   )
 
   # lookup table for OS X marketing names
