@@ -42,6 +42,9 @@ alias about="~/dotfiles/code/about_mac.sh"
 # checkout main/master and pull --rebase every repo under the current dir (or a given dir)
 alias update-repos="~/dotfiles/code/update-repos.sh"
 
+# power-cycle the modem
+alias reboot="~/dotfiles/code/reboot-modem.sh"
+
 # open ios simulator
 alias iossim="open /Applications/Xcode.app/Contents/Developer/Applications/Simulator.app/"
 
