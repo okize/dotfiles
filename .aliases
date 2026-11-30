@@ -37,7 +37,7 @@ alias youtube-dl="yt-dlp"
 alias song-dl="yt-dlp -x --audio-format mp3"
 
 # displays some hardware stats
-alias about="~/dotfiles/code/about_mac.sh"
+alias about="~/dotfiles/code/about-mac.sh"
 
 # checkout main/master and pull --rebase every repo under the current dir (or a given dir)
 alias update-repos="~/dotfiles/code/update-repos.sh"
