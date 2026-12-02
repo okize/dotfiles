@@ -19,6 +19,7 @@
     "defaultMode": "auto",
     "additionalDirectories": []
   },
+  "model": "opus",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -39,6 +40,15 @@
             "type": "command",
             "command": "bash '/Users/morganwigmanich/.claude/hooks/herdr-agent-state.sh' session",
             "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
@@ -104,7 +114,32 @@
     }
   },
   "autoCompactWindow": 200000,
+  "pluginConfigs": {
+    "unifi-network@unifi-plugins": {
+      "options": {
+        "host": "10.0.1.1",
+        "username": "claude-mcp",
+        "verify_ssl": false,
+        "policy_create": false,
+        "policy_update": false,
+        "policy_delete": false,
+        "permission_mode": "confirm",
+        "registration_mode": "lazy"
+      }
+    },
+    "unifi-protect@unifi-plugins": {
+      "options": {
+        "host": "10.0.1.78",
+        "username": "claude-mcp",
+        "verify_ssl": false,
+        "policy_create": false,
+        "policy_update": false,
+        "policy_delete": false,
+        "permission_mode": "confirm",
+        "registration_mode": "lazy"
+      }
+    }
+  },
   "skipDangerousModePermissionPrompt": true,
-  "theme": "auto",
-  "model": "opus"
+  "theme": "auto"
 }
