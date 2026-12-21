@@ -60,7 +60,7 @@ brew "nmap"
 brew "opencode"
 brew "openssh"
 brew "pandoc"
-brew "postgresql@14"
+brew "postgresql@18", link: true
 brew "powerlevel10k"
 brew "pyenv"
 brew "redis"
