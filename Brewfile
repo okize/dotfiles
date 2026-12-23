@@ -60,6 +60,7 @@ brew "nmap"
 brew "opencode"
 brew "openssh"
 brew "pandoc"
+brew "pngquant" # lossy png compression, replaces tinypng4mac
 brew "postgresql@18", link: true
 brew "powerlevel10k"
 brew "pyenv"
