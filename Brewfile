@@ -1,6 +1,4 @@
 tap "github/gh"
-tap "homebrew/bundle"
-tap "homebrew/services"
 tap "lencx/chatgpt", "https://github.com/lencx/ChatGPT.git" # for chatgpt app
 
 # Install GNU core utilities (those that come with macOS are outdated)
